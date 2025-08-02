@@ -1,7 +1,9 @@
 name: flutter_signature
 description: "A new Flutter package project."
 version: 0.0.1
-homepage:
+homepage: https://github.com/Diwakar46/flutter_signature
+repository: https://github.com/Diwakar46/flutter_signature  
+issue_tracker: https://github.com/Diwakar46/flutter_signature/issues
 
 environment:
   sdk: ^3.8.1
@@ -10,12 +12,13 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  path_provider: ^2.1.5
+  pdf: ^3.11.3
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  pdf: ^3.11.3 
-  path_provider: ^2.1.5
+
   flutter_lints: ^5.0.0
 
 # For information on the generic Dart part of this file, see the
